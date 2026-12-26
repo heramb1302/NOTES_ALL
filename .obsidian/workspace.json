@@ -221,8 +221,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "7aac9be39fe72683",
+  "active": "1ed1b8d1760f0a36",
   "lastOpenFiles": [
+    "Angular_Study",
     "FAST_API_PYTHON/SIMPLE_PROJECT/02_Basic Implementation.md",
     "FAST_API_PYTHON/SIMPLE_PROJECT/01_UV.md",
     "FAST_API_PYTHON/03ORM and Mapping with Databse.md",
@@ -267,7 +268,6 @@
     "Django/08_Authenticstion and Authorization/09_Using Django Built In Athuentication Views.md",
     "Pasted image 20260508143638.png",
     "Pasted image 20260508143129.png",
-    "Django/08_Authenticstion and Authorization/08_Implementing Logout.md",
     "Django/08_Authenticstion and Authorization"
   ]
 }
