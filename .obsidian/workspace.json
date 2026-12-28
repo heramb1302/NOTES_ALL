@@ -11,14 +11,17 @@
             "id": "c0b4ffbe2eb9bba3",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "FAST_API_PYTHON/01 Basics.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "01 Basics"
             }
           }
         ]
@@ -208,6 +211,11 @@
   },
   "active": "c0b4ffbe2eb9bba3",
   "lastOpenFiles": [
+    "FAST_API_PYTHON/03ORM and Mapping with Databse.md",
+    "FAST_API_PYTHON/02 All Simple API.md",
+    "FAST_API_PYTHON/01 Basics.md",
+    "React19/01 Basics.md",
+    "React19/02 Sarting with Component.md",
     "Angular_Study/01_Basics/01_BASICS.md",
     "Pasted image 20261226184711.png",
     "Angular_Study/01_Basics",
@@ -216,9 +224,6 @@
     "Angular_Study",
     "FAST_API_PYTHON/SIMPLE_PROJECT/02_Basic Implementation.md",
     "FAST_API_PYTHON/SIMPLE_PROJECT/01_UV.md",
-    "FAST_API_PYTHON/03ORM and Mapping with Databse.md",
-    "FAST_API_PYTHON/02 All Simple API.md",
-    "FAST_API_PYTHON/01 Basics.md",
     "FAST_API_PYTHON/SIMPLE_PROJECT",
     "02_Docker Commands.md",
     "DOCKER AND CICD/Docker CheatSheet ApnaCollege.pdf",
@@ -251,7 +256,6 @@
     "Pasted image 20260509124718.png",
     "Django/09_Pagination/02_Pagination Logic.md",
     "Django/09_Pagination/01_Basics.md",
-    "Django/08_Authenticstion and Authorization/10_Customizing Built-In Authentication Views.md",
     "Pasted image 20260508143638.png"
   ]
 }
