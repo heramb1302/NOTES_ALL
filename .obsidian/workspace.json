@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FAST_API_PYTHON/01 Basics.md",
+                "file": "React19/01 Basics.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -211,9 +211,10 @@
   },
   "active": "c0b4ffbe2eb9bba3",
   "lastOpenFiles": [
+    "FAST_API_PYTHON/04.md",
     "FAST_API_PYTHON/03ORM and Mapping with Databse.md",
-    "FAST_API_PYTHON/02 All Simple API.md",
     "FAST_API_PYTHON/01 Basics.md",
+    "FAST_API_PYTHON/02 All Simple API.md",
     "React19/01 Basics.md",
     "React19/02 Sarting with Component.md",
     "Angular_Study/01_Basics/01_BASICS.md",
@@ -255,7 +256,6 @@
     "Pasted image 20260509140517.png",
     "Pasted image 20260509124718.png",
     "Django/09_Pagination/02_Pagination Logic.md",
-    "Django/09_Pagination/01_Basics.md",
     "Pasted image 20260508143638.png"
   ]
 }
